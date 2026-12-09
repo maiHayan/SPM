@@ -1,3 +1,3 @@
 # SPM
 SPM Lab CA.
-It will be CA-2
+CA should be taken timely. No mobile phone is allowed. 
